@@ -1,0 +1,7 @@
+pytest
+pytest-asyncio
+pytest-cov
+requests
+pytest-html
+pytest-xdist
+python-dotenv

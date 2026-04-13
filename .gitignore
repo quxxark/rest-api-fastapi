@@ -1,0 +1,12 @@
+# Python cache directories
+__pycache__/
+
+# Virtual environment
+venv/
+.env
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
